@@ -1,0 +1,47 @@
+{
+    "blocks": [
+        {
+            "block_number": 0,
+            "timestamp": "2026-12-17T16:36:28.699346",
+            "previous_hash": "0",
+            "merkle_root": "89eb0ac031a63d2421cd05a2fbe41f3ea35f5c3712ca839cbf6b85c4ee07b7a3",
+            "miner_name": "System",
+            "nonce": 0,
+            "records": [
+                "Genesis Block"
+            ],
+            "block_hash": "1e3e29d5566e6b1244723f43ffb14c9d716a0dcfe9ef649c609c7f988028f293"
+        },
+        {
+            "block_number": 1,
+            "timestamp": "2026-12-17T16:37:33.857924",
+            "previous_hash": "1e3e29d5566e6b1244723f43ffb14c9d716a0dcfe9ef649c609c7f988028f293",
+            "merkle_root": "c5a6ba081c57e55174bc6035b64fe061087b7ef43402564d7be158f188637054",
+            "miner_name": "Miner1",
+            "nonce": 181,
+            "records": [
+                "Alice -> Bob: 30",
+                "Bob -> Carol: 20",
+                "reward -> Miner1: 50"
+            ],
+            "block_hash": "0026a54e8ae9ebcba75ba9098cb0468cdbefe10c8510b6aab4f11fe9b6cca139"
+        },
+        {
+            "block_number": 2,
+            "timestamp": "2026-12-17T16:47:19.657495",
+            "previous_hash": "0026a54e8ae9ebcba75ba9098cb0468cdbefe10c8510b6aab4f11fe9b6cca139",
+            "merkle_root": "7647893a0071886cd2b3e67269e9e37723759201ad097bb952be66c710d764ab",
+            "miner_name": "Miner1",
+            "nonce": 310,
+            "records": [
+                "ds -> rs: 400",
+                "Alice -> Bob: 30",
+                "Bob -> Cari: 20",
+                "Cari -> Alice: 10",
+                "reward -> Miner1: 50"
+            ],
+            "block_hash": "003e5d185e89bdd41ff283e0f735d96ef7dc99d23e7971788c949416543a7747"
+        }
+    ],
+    "pending": []
+}
