@@ -23,7 +23,6 @@ class WalletTests(unittest.TestCase):
         private_key = get_private_key("TestAlice")
 
         self.assertEqual(public_key[1], private_key[1])
-
     def test_missing_wallet(self):
         with self.assertRaises(ValueError):
             load_wallet("UnknownUser")

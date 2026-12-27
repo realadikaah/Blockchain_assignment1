@@ -1,11 +1,32 @@
-# AI Usage (PROMPTS.md)
 
-During this assignment, I mainly learned about blockchain by searching for information on the Internet and watching YouTube videos.
+# AI Usage - PROMPTS.md
 
-I used different online materials to understand how blockchain works, how SHA-256 hashing is used, what Merkle Trees are and how Proof of Work mining works.
+## AI Assistance
 
-I tried to understand the main concepts by myself and apply this knowledge while developing the project.
+AI tools were used during the development of this assignment to support the learning and implementation process.
 
-I used Artifical Intelligence only in a few cases when I needed help understanding a topic, solving a programming problem or fixing an small error in my code.
+The assistance included:
 
-Most of the work was done by me through studying, coding and testing the application.
+- Explaining RSA encryption and key generation.
+- Understanding digital signatures and verification.
+- Understanding accounts, wallets and the UTXO model.
+- Explaining Proof of Stake and validator selection.
+- Helping implement Python functions and unit tests.
+- Debugging errors and improving the code.
+- Preparing documentation and testing instructions.
+
+## Development Process
+
+The project was developed step by step. AI assistance was used to understand programming concepts, generate and review code, and solve implementation problems.
+
+The generated code was tested locally using Python and the unittest framework.
+
+The student reviewed and ran the implementation and used the results to continue development.
+
+## Tools
+
+- Chat
+- Python
+- Visual Studio Code
+- macOS Terminal
+- Git and GitHub

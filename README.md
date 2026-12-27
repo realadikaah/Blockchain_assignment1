@@ -1,82 +1,58 @@
-# Blockchain Assignment 1
+# Blockchain Assignment 2
+
+## Student Information
+
+Name: Adilzhan Tolegen
+
+Group: SE-2538
 
 ## About the Project
 
-This project is a simple blockchain application made with Python.
-The program allows users to add transactions, create blocks, mine new blocks and check if the blockchain is valid.
-It also uses SHA-256 hashing and Merkle Trees to make the blockchain more secure.
+This project is a Python-based blockchain application developed as a continuation of Assignment 1.
 
-## Technologies Used
-Python, JSON, SHA-256, Merkle Tree, Proof of Work
+The project demonstrates RSA asymmetric encryption, digital signatures, accounts and wallets, UTXO transactions, Proof of Stake, blockchain verification, and a console client.
+
+## Technologies
+
+Python 3
+
+RSA
+
+SHA-256
+
+Digital Signatures
+
+UTXO
+
+Proof of Stake
+
+Python Unittest
 
 ## Project Structure
 
-```text
-Blockchain_assignment1/
-│
-├── src/
-│   ├── sha256.py
-│   ├── merkle_tree.py
-│   ├── transaction.py
-│   ├── block.py
-│   ├── blockchain.py
-│   ├── miner.py
-│   └── main.py
-│
-├── chain.json
-├── README.md
-└── PROMPTS.md
-```
-
-## Main Features
-
-1. SHA-256 hashing implemented from scratch.
-2. Merkle Tree construction and Merkle Root calculation.
-3. Merkle Proof verification for transactions.
-4. Block creation with transaction records.
-5. Genesis Block creation.
-6. Mining blocks using Proof of Work.
-7. Mining difficulty requires the block hash to start with `00`.
-8. Each mined block gives the miner a reward of 50.
-9. Blockchain verification.
-10. Detection of changes in stored transactions.
-11. Two clients can use the same `chain.json` file.
+- src/rsa.py - RSA key generation, encryption and decryption.
+- src/signature.py - Digital signatures and verification.
+- src/wallet.py - Account and wallet management.
+- src/utxo.py - UTXO transactions and balance calculation.
+- src/pos.py - Proof of Stake implementation.
+- src/verification.py - Blockchain verification functions.
+- src/client.py - Console application.
+- tests/ - Unit tests.
 
 ## How to Run
 
-Make sure Python 3 is installed.
+Run the console application:
 
-Open the project folder in the terminal and run:
+python3 src/client.py
 
-```bash
-python3 src/main.py
-```
+Run all tests:
 
-The main menu will appear.
+python3 -m unittest discover -s tests -v
 
-## Menu Options
+## GitHub Repository
 
-1. Add transaction
-2. Show pending transactions
-3. Mine block
-4. Verify blockchain
-5. Show all blocks
-6. Show block details
-7. Check transaction with Merkle Proof
-0. Exit
+https://github.com/realadikaah/Blockchain_assignment1
 
-## Testing
+## Documentation
 
-The project was tested with different inputs.
-
-- SHA-256 was tested with empty input, `abc` and `Hello`.
-- Avalanche Effect was checked by changing one letter.
-- Merkle Root and Merkle Proof were tested.
-- Block mining was tested with the required `00` prefix.
-- Blockchain verification was tested.
-- Two clients were opened to check shared blockchain data.
-- Transaction modification was tested to check error detection.
-
-## Conclusion
-
-During this assignment, I learned how a basic blockchain works, how blocks are connected using hashes, how Merkle Trees are used and how Proof of Work mining is performed.
+The project report is provided in the submission files.
