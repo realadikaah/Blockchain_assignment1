@@ -1,20 +1,34 @@
-# Blockchain Assignment 1
+
+# Blockchain Assignment 2
 
 ## About the Project
 
-This project is a simple blockchain application made with Python.
-The program allows users to add transactions, create blocks, mine new blocks and check if the blockchain is valid.
-It also uses SHA-256 hashing and Merkle Trees to make the blockchain more secure.
+This project is a Python-based blockchain application developed as a continuation of Assignment 1.
+
+The assignment focuses on asymmetric encryption, digital signatures, accounts and wallets, UTXO transactions, Proof of Stake and blockchain verification.
 
 ## Technologies Used
-Python, JSON, SHA-256, Merkle Tree, Proof of Work
+
+- Python 3
+- RSA encryption
+- SHA-256 hashing
+- Digital signatures
+- UTXO model
+- Proof of Stake
+- Unit testing
 
 ## Project Structure
 
 ```text
 Blockchain_assignment1/
-│
 ├── src/
+│   ├── rsa.py
+│   ├── signature.py
+│   ├── wallet.py
+│   ├── utxo.py
+│   ├── pos.py
+│   ├── verification.py
+│   ├── client.py
 │   ├── sha256.py
 │   ├── merkle_tree.py
 │   ├── transaction.py
@@ -22,7 +36,10 @@ Blockchain_assignment1/
 │   ├── blockchain.py
 │   ├── miner.py
 │   └── main.py
-│
+├── tests/
+├── wallets/
+├── data/
+├── report/
 ├── chain.json
 ├── README.md
 └── PROMPTS.md
@@ -30,53 +47,68 @@ Blockchain_assignment1/
 
 ## Main Features
 
-1. SHA-256 hashing implemented from scratch.
-2. Merkle Tree construction and Merkle Root calculation.
-3. Merkle Proof verification for transactions.
-4. Block creation with transaction records.
-5. Genesis Block creation.
-6. Mining blocks using Proof of Work.
-7. Mining difficulty requires the block hash to start with `00`.
-8. Each mined block gives the miner a reward of 50.
-9. Blockchain verification.
-10. Detection of changes in stored transactions.
-11. Two clients can use the same `chain.json` file.
+1. RSA key generation, encryption and decryption.
+2. Digital signatures and signature verification.
+3. Account and wallet creation.
+4. UTXO-based transactions.
+5. Faucet transactions.
+6. Proof of Stake validator selection.
+7. Staking and unstaking.
+8. Basic blockchain verification.
+9. Console client and blockchain explorer.
+10. Unit tests for the main modules.
 
-## How to Run
+## Installation
 
 Make sure Python 3 is installed.
 
-Open the project folder in the terminal and run:
+Clone the repository and open the project folder:
 
 ```bash
-python3 src/main.py
+git clone -b assignment-2 https://github.com/realadikaah/Blockchain_assignment1.git
+cd Blockchain_assignment1
 ```
 
-The main menu will appear.
+No external Python packages are required for the current implementation.
 
-## Menu Options
+## How to Run
 
-1. Add transaction
-2. Show pending transactions
-3. Mine block
-4. Verify blockchain
-5. Show all blocks
-6. Show block details
-7. Check transaction with Merkle Proof
-0. Exit
+Run the console application:
+
+```bash
+python3 src/client.py
+```
+
+Run the RSA example:
+
+```bash
+python3 src/rsa.py
+```
+
+Run the Proof of Stake example:
+
+```bash
+python3 src/pos.py
+```
+
+Run all unit tests:
+
+```bash
+python3 -m unittest discover -s tests -v
+```
 
 ## Testing
 
-The project was tested with different inputs.
+The project includes unit tests for:
 
-- SHA-256 was tested with empty input, `abc` and `Hello`.
-- Avalanche Effect was checked by changing one letter.
-- Merkle Root and Merkle Proof were tested.
-- Block mining was tested with the required `00` prefix.
-- Blockchain verification was tested.
-- Two clients were opened to check shared blockchain data.
-- Transaction modification was tested to check error detection.
+- RSA operations
+- Digital signatures
+- Wallet creation
+- UTXO transactions
+- Proof of Stake
+- Blockchain verification
+- SHA-256 and Merkle Tree functionality
 
 ## Conclusion
 
-During this assignment, I learned how a basic blockchain works, how blocks are connected using hashes, how Merkle Trees are used and how Proof of Work mining is performed.
+This assignment demonstrates the main concepts of blockchain security and transaction processing. It extends the first assignment with RSA encryption, digital signatures, wallet management, UTXO transactions and Proof of Stake.
